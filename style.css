@@ -50,8 +50,6 @@ scrollbar-width: thin;
 [class~=ModalLayout-module__modal][class~=WelcomeSelectServer-module__modal] [class~=boxBody] [class~=WelcomeSelectServer-module__servers] [class~=WelcomeSelectServer-module__server] [class~=WelcomeSelectServer-module__serverName] {
     border-bottom-width: .020833333in;
 }
-.SelectContent-module__selectorWrapper {
-  display: none;}
 [class~=ModalLayout-module__modal][class~=WelcomeSelectServer-module__modal] [class~=boxBody] [class~=WelcomeSelectServer-module__servers] [class~=WelcomeSelectServer-module__server] [class~=WelcomeSelectServer-module__serverName] {
     border-bottom-style: solid;
 }

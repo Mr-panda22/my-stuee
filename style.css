@@ -35,7 +35,7 @@ input#buyCount {
 .ProductModal-module__dropdown .productModalDescription {
 overflow-y: scroll;  
   overflow-x: hidden;
-    max-height: 430px;
+    max-height:525px;
     margin-bottom: 15px;
 }
 
@@ -4567,10 +4567,12 @@ button[data-categoryid="331312"] {
 }
 
 .ModalLayout-module__modal.ProductModal-module__dropdown .boxBody {
-  grid-template-areas:
-    "productModalImg productModalDescription productModalDescription"
-    "SelectContent-module__selectorWrapper productModalDescription productModalDescription"
-    "productModalGiveText productModalGiveText productModalGiveText";}
+    grid-template-areas:
+        "productModalImg productModalDescription productModalDescription"
+        "SelectContent-module__selectorWrapper productModalDescription productModalDescription"
+        "ProductModal-module__form productModalDescription productModalDescription"
+        "productModalGiveText productModalGiveText productModalGiveText";
+}
 
 .ModalLayout-module__modal.ProductModal-module__set .boxBody .ProductModal-module__form .productModalFormRow:nth-child(1) .productModalFormRowItem:nth-child(1) .TotalSum-module__label {
     width: fit-content;

@@ -2265,7 +2265,7 @@ scrollbar-width: thin;
 }
 
 .ModalLayout-module__modal.ProductModal-module__command .boxBody .ProductModal-module__form .productModalFormRow:nth-child(2),[class~=ModalLayout-module__modal][class~=ProductModal-module__dropdown] [class~=boxBody] [class~=ProductModal-module__form] [class~=productModalFormRow]:nth-child(2),[class~=ModalLayout-module__modal][class~=ProductModal-module__item] [class~=boxBody] [class~=ProductModal-module__form] [class~=productModalFormRow]:nth-child(2) {
-    display: none;
+    display: no1ne;
 }
 
 .ModalLayout-module__modal.ProductModal-module__command .boxBody .ProductModal-module__form .productModalFormRow:nth-child(1) .productModalFormRowItem:nth-child(2) .CountSelector-module__inputWrapper .CountSelector-module__changeCountBtn.CountSelector-module__left {
